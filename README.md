@@ -28,16 +28,6 @@ I'm a backend developer from Pakistan with **3+ years** of experience building s
 - I turn complex business logic into clean, maintainable Laravel code
 - Focused on performance, clean architecture and well-documented APIs
 
-```php
-$furqan = [
-    'role'       => 'Backend Developer',
-    'stack'      => ['Laravel', 'PHP', 'MySQL', 'Node.js'],
-    'experience' => '3+ years',
-    'projects'   => '40+ delivered',
-    'open_to'    => 'Remote opportunities',
-];
-```
-
 <br/>
 
 <!-- ===================================================================== -->
@@ -54,30 +44,6 @@ $furqan = [
 | **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-161b2e?style=flat-square&logo=amazonwebservices&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-161b2e?style=flat-square&logo=cloudflare&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-161b2e?style=flat-square&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/Apache-161b2e?style=flat-square&logo=apache&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-161b2e?style=flat-square&logo=linux&logoColor=white) ![cPanel](https://img.shields.io/badge/cPanel-161b2e?style=flat-square&logo=cpanel&logoColor=white) |
 | **Integrations & SEO** | ![Stripe](https://img.shields.io/badge/Stripe-161b2e?style=flat-square&logo=stripe&logoColor=white) ![Payment Gateways](https://img.shields.io/badge/Payment%20Gateways-161b2e?style=flat-square&logo=visa&logoColor=white) ![Search Console](https://img.shields.io/badge/Search%20Console-161b2e?style=flat-square&logo=googlesearchconsole&logoColor=white) ![PageSpeed](https://img.shields.io/badge/PageSpeed%20Insights-161b2e?style=flat-square&logo=pagespeedinsights&logoColor=white) |
 | **Tools** | ![Git](https://img.shields.io/badge/Git-161b2e?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-161b2e?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-161b2e?style=flat-square&logo=visualstudiocode&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-161b2e?style=flat-square&logo=postman&logoColor=white) |
-
-<br/>
-
-<!-- ===================================================================== -->
-<!--                            GITHUB  STATS                              -->
-<!-- ===================================================================== -->
-## GitHub Stats
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Furqan1122&show_icons=true&hide_border=true&count_private=true&bg_color=00000000&title_color=4f8ef7&icon_color=7c3aed&text_color=9aa3bd&ring_color=4f8ef7"/>
-&nbsp;
-<img height="170em" src="https://streak-stats.demolab.com?user=Furqan1122&hide_border=true&background=00000000&ring=7c3aed&fire=4f8ef7&currStreakNum=e8eaf0&sideNums=e8eaf0&currStreakLabel=4f8ef7&sideLabels=9aa3bd&dates=6b7280&stroke=2a2f45"/>
-
-</div>
-
-<br/>
-
-<!-- ===================================================================== -->
-<!--                          ACTIVITY  GRAPH                              -->
-<!-- ===================================================================== -->
-## Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Furqan1122&bg_color=0d1117&color=e8eaf0&line=4f8ef7&point=7c3aed&area=true&area_color=4f8ef7&hide_border=true&custom_title=Contribution%20Graph"/>
 
 <br/>
 
